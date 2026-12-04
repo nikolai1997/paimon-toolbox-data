@@ -3,7 +3,7 @@
     {
       "kind": "metadata",
       "path": "metadata.json",
-      "sha256": "88b2ef0f963651882bf8168c1a0a1c0c3236be9245589c867e44134cf0c6976a"
+      "sha256": "ab03b6985bc7171f9aee492047e8b95554fbddf639b3e0663e19fc6d84b5cb3c"
     },
     {
       "kind": "characters",
@@ -28,19 +28,19 @@
     {
       "kind": "config",
       "path": "config.json",
-      "sha256": "e2b0fc11a70668ca390a61ca9c2ff347bfa848e283b59c5767faa64a1d7899ff"
+      "sha256": "011ad25cf19d31cb9d051132f8d14b1a63d0e9e9a26a6026677b60b17bb2f235"
     },
     {
       "kind": "latest",
       "path": "latest.json",
-      "sha256": "fc725acd8e9320763d71fa90b6316866cc31d54fc189415eeb92499193634e93"
+      "sha256": "4ccc5e7648199b2a4beceebfe5263dc361e16d915b874d3974fc30cdfd3de8f6"
     },
     {
       "kind": "announcements",
       "path": "announcements.json",
-      "sha256": "f09ee5ee16e629b46d0efd4e12c5ec4cf9698196c1a6286cdbcf904d119faa22"
+      "sha256": "b1367dd402d1b87b1ead3035b6a733688a9b782be4e705dcf6d30725bdea164d"
     }
   ],
-  "generatedAt": "2026-12-02T16:13:08Z",
+  "generatedAt": "2026-12-04T09:42:28Z",
   "schemaVersion": 1
 }

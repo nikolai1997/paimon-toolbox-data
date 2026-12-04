@@ -31,6 +31,16 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/02/7d600b3326e76f8de921c877590660b3_1662699388422159585_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2026-12-15 23:59:59",
+      "id": "22070",
+      "startTime": "2026-12-04 12:00:00",
+      "subtitle": "「长夜」——《原神》网页活动上线！",
+      "title": "「长夜」网页活动开启，预约新版本并收集七国「长夜剪影」，集齐可获120原石！",
+      "type": "游戏公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2023/01/31/ab26bd549f42e9994d6946ae0f286b2e_6457522219866312059.jpg",
       "contentURL": null,
       "endTime": "2027-01-01 12:00:00",
@@ -342,5 +352,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T16:13:08Z"
+  "updatedAt": "2026-12-04T09:42:28Z"
 }
