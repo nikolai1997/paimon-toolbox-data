@@ -3,7 +3,7 @@
     {
       "kind": "metadata",
       "path": "metadata.json",
-      "sha256": "272c5c70fa923665343ebbbd27f25047dd411d3cc08235f183456c85bdbfb529"
+      "sha256": "31b1dcc4058b2f0aa91352c62d783292c48daa151bdbb41d05835831bd8a51cd"
     },
     {
       "kind": "characters",
@@ -33,14 +33,14 @@
     {
       "kind": "latest",
       "path": "latest.json",
-      "sha256": "199e7d6ed365093cf9e1753f45b74587a60dbfeda5f31ab58990f115fa368257"
+      "sha256": "8145c1bec18cee6e0f3d9d8612d0e141ec4e9ef1a42919f1b8353c2f67d4d311"
     },
     {
       "kind": "announcements",
       "path": "announcements.json",
-      "sha256": "8cff552cb2e8cc295c2c1e2be6e3d6108e9bd36d66b5ba52adec5b918962bf12"
+      "sha256": "3da335c865f845df6754f391866723eab5760f51893f584917bfea9ed7b5f24b"
     }
   ],
-  "generatedAt": "2026-12-04T19:07:35Z",
+  "generatedAt": "2026-12-05T10:45:55Z",
   "schemaVersion": 1
 }

@@ -121,6 +121,16 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2022/12/07/e2c3f903679858d612bab9b391191da7_4620723103386718323.jpg",
+      "contentURL": null,
+      "endTime": "2026-12-14 03:59:59",
+      "id": "3364",
+      "startTime": "2026-12-05 12:00:00",
+      "subtitle": "「地脉移涌」",
+      "title": "「地脉移涌」活动：「藏金之花」「启示之花」双倍掉落！",
+      "type": "活动公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/10/056f4221b3d12025a1bf2529baf6787b_2041703663922999745_transformed.png",
       "contentURL": null,
       "endTime": "2026-12-07 03:59:59",
@@ -362,5 +372,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T19:07:35Z"
+  "updatedAt": "2026-12-05T10:45:55Z"
 }
