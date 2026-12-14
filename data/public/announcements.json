@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/08/b19883fa2d3942162cc4bbd6fb547124_6269825287637224744_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2026-12-16 06:00:00",
+      "id": "22079",
+      "startTime": "2026-12-14 11:10:00",
+      "subtitle": "7.3版本更新维护预告",
+      "title": "7.3版本更新维护预告",
+      "type": "游戏公告"
+    },
+    {
       "banner": null,
       "contentURL": null,
       "endTime": "2026-12-16 06:00:00",
@@ -131,13 +141,83 @@
       "type": "游戏公告"
     },
     {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2022/12/07/e2c3f903679858d612bab9b391191da7_4620723103386718323.jpg",
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/73caa5abd12fe6ad6e4b2670516c9132_7490225685927656705_transformed.jpg",
       "contentURL": null,
-      "endTime": "2026-12-14 03:59:59",
-      "id": "3364",
-      "startTime": "2026-12-05 12:00:00",
-      "subtitle": "「地脉移涌」",
-      "title": "「地脉移涌」活动：「藏金之花」「启示之花」双倍掉落！",
+      "endTime": "2027-01-05 17:59:00",
+      "id": "22037",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「极夜初晓时」祈愿",
+      "title": "「极夜初晓时」祈愿：「霜冕昭苏·安娜丝塔夏(冰)」概率UP！",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/fe0b65f44955ca025b6884595a9a2340_8667704666267201552_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-05 17:59:00",
+      "id": "22038",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「奉星执仪」祈愿",
+      "title": "「奉星执仪」祈愿：「冬宫侍影·达妮卡(雷)」概率UP！",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/09/db46229af4f63e72a38e9404c2eb16f6_7949064397833704442_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-05 17:59:00",
+      "id": "22043",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「神铸赋形」祈愿",
+      "title": "「神铸赋形」祈愿：「弓·银昼」「双手剑·春潮」概率UP！",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/3319c50599ba6dad843ba6d539a0948e_4466442417597842387_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-26 14:59:59",
+      "id": "22039",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「她所眷爱的世界」",
+      "title": "「她所眷爱的世界」时限内完成魔神任务，可额外获得原石、角色突破素材等奖励",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/5c466f9524fd6fc53dcd6ee6667e51f5_8004326618096416737_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-27 07:00:00",
+      "id": "22040",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「宫廷女仆的自我修养」",
+      "title": "「宫廷女仆的自我修养」世界任务说明",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/2fd2ab5ed5fae2a8e9a2f586f2cecec3_1211737576480304466_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2026-12-30 23:59:59",
+      "id": "22041",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「冒险助力礼包」",
+      "title": "「冒险助力礼包」第54期限时上架",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/7e3fdef6efbcc04cb7a5838251740f13_3752341651882613383_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-25 03:59:59",
+      "id": "22042",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「留馈纪行」",
+      "title": "「留馈纪行」活动说明",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2024/08/15/fe6251f7e7d93e3670d59fa03f4066df_7611091712380344688.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-27 07:00:00",
+      "id": "20661",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「七圣召唤」铸境研炼",
+      "title": "「七圣召唤」铸境研炼：奕思巧战",
       "type": "活动公告"
     },
     {
@@ -231,16 +311,6 @@
       "type": "活动公告"
     },
     {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/22/d963610a533c0845d27c299fc787dee3_7215570413195948473_transformed.png",
-      "contentURL": null,
-      "endTime": "2026-12-14 03:59:59",
-      "id": "21974",
-      "startTime": "2026-11-02 12:00:00",
-      "subtitle": "「灵圣纪行」",
-      "title": "「灵圣纪行」活动说明",
-      "type": "活动公告"
-    },
-    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2024/11/05/b4bce45d1b78ce5aef4399d8aa2a51da_6095647547673851587.jpg",
       "contentURL": null,
       "endTime": "2026-12-16 07:00:00",
@@ -281,13 +351,43 @@
       "type": "活动公告"
     },
     {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/26/b863d3bc37e5a8fa0c6efaa5408c8b58_5290129021163332918_transformed.jpg",
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/02/c43583c71a7b1ba1480519156d8eba36_3603666354293741200_transformed.jpg",
       "contentURL": null,
-      "endTime": "2026-12-14 03:59:59",
-      "id": "21992",
-      "startTime": "2026-11-28 12:00:00",
-      "subtitle": "「游赏耀星·漫兴」",
-      "title": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」",
+      "endTime": "2027-01-27 07:00:00",
+      "id": "22055",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「角弈赛季」",
+      "title": "「角弈赛季」赛季开启公告说明",
+      "type": "千星奇域"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/10/8bc9ed94fb814696bd10be0bf18cc891_7018941565511357400_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-27 07:00:00",
+      "id": "22053",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「绮衣珍赏·英飒」",
+      "title": "「绮衣珍赏·英飒」参与获得自选奇偶装扮套装「速核寒锋」一套",
+      "type": "千星奇域"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/02/baaf77b41d4724daba9d30eb473b0cc5_1518532356314843502_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-25 03:59:59",
+      "id": "22051",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「奇域秘藏·云光流岚」",
+      "title": "「奇域秘藏·云光流岚」奇偶装扮上架",
+      "type": "千星奇域"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/04/ed3142759174f4dee3aec6207c862646_4064646110279401346_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-25 03:59:59",
+      "id": "22050",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「奇域秘藏·巧阵角弈」",
+      "title": "「奇域秘藏·巧阵角弈」奇偶装扮上新",
       "type": "千星奇域"
     },
     {
@@ -311,26 +411,6 @@
       "type": "千星奇域"
     },
     {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/26/ab62a3156ec573b0ac4019c52ad92879_8457739668128220446_transformed.jpg",
-      "contentURL": null,
-      "endTime": "2026-12-14 03:59:59",
-      "id": "21990",
-      "startTime": "2026-11-02 12:00:00",
-      "subtitle": "「奇域秘藏·雪阵霜庭」",
-      "title": "「奇域秘藏·雪阵霜庭」奇偶装扮上架",
-      "type": "千星奇域"
-    },
-    {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/26/e9314ad5d1f13d7b9152b0a5df67b54b_4927859762068964616_transformed.jpg",
-      "contentURL": null,
-      "endTime": "2026-12-14 03:59:59",
-      "id": "21989",
-      "startTime": "2026-11-02 12:00:00",
-      "subtitle": "「奇域秘藏·覆音谐度」",
-      "title": "「奇域秘藏·覆音谐度」奇偶装扮上新",
-      "type": "千星奇域"
-    },
-    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/12/03/07ea55cd37ec7881c25500e101a50c56_1948804034911099900_transformed.jpg",
       "contentURL": null,
       "endTime": "2035-12-01 00:00:00",
@@ -342,5 +422,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:35:22Z"
+  "updatedAt": "2026-12-14T10:49:11Z"
 }
