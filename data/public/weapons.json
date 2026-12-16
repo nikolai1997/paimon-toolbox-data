@@ -5044,5 +5044,45 @@
     "rarity": 1,
     "stat": "基础攻击力",
     "type": "单手剑"
+  },
+  {
+    "iconURL": "https://enka.network/ui/UI_EquipIcon_Bow_Ullr.png",
+    "id": 15517,
+    "materials": [
+      "凛雪帝皇的复生",
+      "雪结片心",
+      "幻造萤屑",
+      "凛雪帝皇的庆仪",
+      "雪结镜心",
+      "幻造裂晶",
+      "凛雪帝皇的悲恤",
+      "雪结无明心",
+      "幻造晶鳞石",
+      "凛雪帝皇的辞决"
+    ],
+    "name": "银昼",
+    "rarity": 5,
+    "stat": "暴击伤害",
+    "type": "弓"
+  },
+  {
+    "iconURL": "https://enka.network/ui/UI_EquipIcon_Claymore_Anchor.png",
+    "id": 12517,
+    "materials": [
+      "苍星军势的始动",
+      "沉积残片",
+      "嵌合种",
+      "苍星军势的集结",
+      "沉积结块",
+      "并生嵌合胞",
+      "苍星军势的鸣令",
+      "沉积增生物",
+      "源生嵌合体",
+      "苍星军势的征服"
+    ],
+    "name": "春潮",
+    "rarity": 5,
+    "stat": "攻击力",
+    "type": "双手剑"
   }
 ]
