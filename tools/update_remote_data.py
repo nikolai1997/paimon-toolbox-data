@@ -188,6 +188,7 @@ def main() -> int:
         ),
     )
 
+    payload = apply_live_data_fallbacks(payload, read_json_if_exists(manual_dir / "live-data-fallbacks.json") or {})
     generated = generate_public_data(payload, public_dir, args.base_url)
     zip_path = package_release(public_dir, release_dir, generated)
     print(f"wrote {public_dir}")
@@ -386,6 +387,41 @@ def build_official_manual_payload(
     if asset_overrides:
         apply_asset_overrides(payload, asset_overrides)
     return payload
+
+
+def apply_live_data_fallbacks(payload: RemoteDataPayload, fallback: dict[str, Any]) -> RemoteDataPayload:
+    """Backfill released data until the primary sources include it."""
+    def fill_missing_ids(primary: list[dict[str, Any]], key: str) -> list[dict[str, Any]]:
+        ids = {row["id"] for row in primary}
+        names = {row["name"] for row in primary}
+        result = list(primary)
+        for row in fallback.get(key, []):
+            if row["id"] not in ids and row["name"] not in names:
+                result.append(row)
+                ids.add(row["id"])
+                names.add(row["name"])
+        return result
+
+    def banner_identity(row: dict[str, Any]) -> tuple[int, str, Any]:
+        end = datetime.fromisoformat(row["to"])
+        return row["type"], row["name"], end.astimezone(timezone.utc).replace(second=0, microsecond=0)
+
+    events = list(payload.gacha_events)
+    for row in fallback.get("gachaEvents", []):
+        matching = [i for i, event in enumerate(events) if banner_identity(event) == banner_identity(row)]
+        if not matching:
+            events.append(row)
+            continue
+        for index in matching:
+            existing = events[index]
+            if not existing.get("version") or not existing.get("upOrangeList") or not existing.get("upPurpleList"):
+                events[index] = {**existing, **row}
+
+    return replace(payload,
+                   characters=fill_missing_ids(payload.characters, "characters"),
+                   weapons=fill_missing_ids(payload.weapons, "weapons"),
+                   materials=fill_missing_ids(payload.materials, "materials"),
+                   gacha_events=events)
 
 
 def generate_public_data(payload: RemoteDataPayload, public_dir: Path, base_url: str) -> list[GeneratedFile]:
