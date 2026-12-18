@@ -3,7 +3,7 @@
     {
       "kind": "metadata",
       "path": "metadata.json",
-      "sha256": "cd99be85630ca44a8961c79bc25f00202f963ecc2a6d560460408b8873a90a8e"
+      "sha256": "7888794e64ee7a305370c62e942710f7aebdcbeea61305b5891c3c6d5a626039"
     },
     {
       "kind": "characters",
@@ -23,7 +23,7 @@
     {
       "kind": "gachaEvents",
       "path": "gacha-events.json",
-      "sha256": "5534ba303994708f89f790956909ac17b1e559aa64f72705d30f384c8e1f41bf"
+      "sha256": "76517207cf5ccdebea044759e1fdd9f721bfe1bbe08378ee050970a472103688"
     },
     {
       "kind": "config",
@@ -33,14 +33,14 @@
     {
       "kind": "latest",
       "path": "latest.json",
-      "sha256": "ad9c69ccb1bc194845004b18f8b5b0ec4133e18bedffba3427c766557cb7a423"
+      "sha256": "fc25e439ebe80029aaa49ece4e827d4c7838998152700bf4097fe17362fc7b03"
     },
     {
       "kind": "announcements",
       "path": "announcements.json",
-      "sha256": "f4715a4dc903a3f21be8033c38af9ccabaa6560b6687e1d67d4cd5f4a48f5b20"
+      "sha256": "8fa478e34153471a73360b8ba6d82cbe48dde3de7ad5dc71bfdabf2e54feb13a"
     }
   ],
-  "generatedAt": "2026-12-16T15:59:59Z",
+  "generatedAt": "2026-12-18T18:57:31Z",
   "schemaVersion": 1
 }
