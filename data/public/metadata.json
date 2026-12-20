@@ -50,6 +50,100 @@
     {
       "cultivation": {
         "ascensionGemNames": [
+          "哀叙冰玉碎屑",
+          "哀叙冰玉断片",
+          "哀叙冰玉块",
+          "哀叙冰玉"
+        ],
+        "bossMaterialName": "破碎的稳定锚",
+        "commonMaterialNames": [
+          "嵌合种",
+          "并生嵌合胞",
+          "源生嵌合体"
+        ],
+        "localSpecialtyName": "妖精绿艾",
+        "talentBookNames": [
+          "「慈爱」的教导",
+          "「慈爱」的指引",
+          "「慈爱」的哲学"
+        ],
+        "weeklyBossMaterialName": "光溢幻象的冠冕"
+      },
+      "element": "冰",
+      "iconURL": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
+      "id": 10000149,
+      "materials": [
+        "哀叙冰玉碎屑",
+        "妖精绿艾",
+        "嵌合种",
+        "哀叙冰玉断片",
+        "破碎的稳定锚",
+        "并生嵌合胞",
+        "哀叙冰玉块",
+        "源生嵌合体",
+        "哀叙冰玉",
+        "「慈爱」的哲学",
+        "光溢幻象的冠冕",
+        "智识之冕",
+        "「慈爱」的教导",
+        "「慈爱」的指引"
+      ],
+      "name": "安娜丝塔夏",
+      "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Anastasya.png",
+      "rarity": 5,
+      "region": "至冬",
+      "weaponType": "弓"
+    },
+    {
+      "cultivation": {
+        "ascensionGemNames": [
+          "最胜紫晶碎屑",
+          "最胜紫晶断片",
+          "最胜紫晶块",
+          "最胜紫晶"
+        ],
+        "bossMaterialName": "破损的燧石",
+        "commonMaterialNames": [
+          "幻造萤屑",
+          "幻造裂晶",
+          "幻造晶鳞石"
+        ],
+        "localSpecialtyName": "植绒草",
+        "talentBookNames": [
+          "「荣光」的教导",
+          "「荣光」的指引",
+          "「荣光」的哲学"
+        ],
+        "weeklyBossMaterialName": "扭曲的枯枝"
+      },
+      "element": "雷",
+      "iconURL": "https://enka.network/ui/UI_AvatarIcon_Danica.png",
+      "id": 10000147,
+      "materials": [
+        "最胜紫晶碎屑",
+        "植绒草",
+        "幻造萤屑",
+        "最胜紫晶断片",
+        "破损的燧石",
+        "幻造裂晶",
+        "最胜紫晶块",
+        "幻造晶鳞石",
+        "最胜紫晶",
+        "「荣光」的哲学",
+        "扭曲的枯枝",
+        "智识之冕",
+        "「荣光」的教导",
+        "「荣光」的指引"
+      ],
+      "name": "达妮卡",
+      "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Danica.png",
+      "rarity": 5,
+      "region": "至冬",
+      "weaponType": "双手剑"
+    },
+    {
+      "cultivation": {
+        "ascensionGemNames": [
           "自在松石碎屑",
           "自在松石断片",
           "自在松石块",
@@ -164,6 +258,7 @@
         "weeklyBossMaterialName": "贤医的假面"
       },
       "element": "雷",
+      "iconURL": "https://enka.network/ui/UI_AvatarIcon_Mitya.png",
       "id": 10000136,
       "materials": [
         "最胜紫晶碎屑",
@@ -182,6 +277,7 @@
         "「慈爱」的指引"
       ],
       "name": "米提亚",
+      "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Mitya.png",
       "rarity": 5,
       "region": "至冬",
       "weaponType": "法器"
@@ -3454,6 +3550,7 @@
         "weeklyBossMaterialName": "赝作的树脂"
       },
       "element": "雷",
+      "iconURL": "https://enka.network/ui/UI_AvatarIcon_Valeriy.png",
       "id": 10000137,
       "materials": [
         "最胜紫晶碎屑",
@@ -3472,6 +3569,7 @@
         "「荣光」的指引"
       ],
       "name": "瓦列里",
+      "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Valeriy.png",
       "rarity": 4,
       "region": "至冬",
       "weaponType": "单手剑"
@@ -5825,100 +5923,6 @@
       "rarity": 4,
       "region": "蒙德",
       "weaponType": "法器"
-    },
-    {
-      "cultivation": {
-        "ascensionGemNames": [
-          "哀叙冰玉碎屑",
-          "哀叙冰玉断片",
-          "哀叙冰玉块",
-          "哀叙冰玉"
-        ],
-        "bossMaterialName": "破碎的稳定锚",
-        "commonMaterialNames": [
-          "嵌合种",
-          "并生嵌合胞",
-          "源生嵌合体"
-        ],
-        "localSpecialtyName": "妖精绿艾",
-        "talentBookNames": [
-          "「慈爱」的教导",
-          "「慈爱」的指引",
-          "「慈爱」的哲学"
-        ],
-        "weeklyBossMaterialName": "光溢幻象的冠冕"
-      },
-      "element": "冰",
-      "iconURL": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
-      "id": 10000149,
-      "materials": [
-        "哀叙冰玉碎屑",
-        "哀叙冰玉断片",
-        "哀叙冰玉块",
-        "哀叙冰玉",
-        "破碎的稳定锚",
-        "妖精绿艾",
-        "嵌合种",
-        "并生嵌合胞",
-        "源生嵌合体",
-        "「慈爱」的教导",
-        "「慈爱」的指引",
-        "「慈爱」的哲学",
-        "光溢幻象的冠冕",
-        "智识之冕"
-      ],
-      "name": "安娜丝塔夏",
-      "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Anastasya.png",
-      "rarity": 5,
-      "region": "至冬",
-      "weaponType": "弓"
-    },
-    {
-      "cultivation": {
-        "ascensionGemNames": [
-          "最胜紫晶碎屑",
-          "最胜紫晶断片",
-          "最胜紫晶块",
-          "最胜紫晶"
-        ],
-        "bossMaterialName": "破损的燧石",
-        "commonMaterialNames": [
-          "幻造萤屑",
-          "幻造裂晶",
-          "幻造晶鳞石"
-        ],
-        "localSpecialtyName": "植绒草",
-        "talentBookNames": [
-          "「荣光」的教导",
-          "「荣光」的指引",
-          "「荣光」的哲学"
-        ],
-        "weeklyBossMaterialName": "扭曲的枯枝"
-      },
-      "element": "雷",
-      "iconURL": "https://enka.network/ui/UI_AvatarIcon_Danica.png",
-      "id": 10000147,
-      "materials": [
-        "最胜紫晶碎屑",
-        "最胜紫晶断片",
-        "最胜紫晶块",
-        "最胜紫晶",
-        "破损的燧石",
-        "植绒草",
-        "幻造萤屑",
-        "幻造裂晶",
-        "幻造晶鳞石",
-        "「荣光」的教导",
-        "「荣光」的指引",
-        "「荣光」的哲学",
-        "扭曲的枯枝",
-        "智识之冕"
-      ],
-      "name": "达妮卡",
-      "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Danica.png",
-      "rarity": 5,
-      "region": "至冬",
-      "weaponType": "双手剑"
     }
   ],
   "materials": [
@@ -6515,7 +6519,7 @@
       "iconURL": "https://enka.network/ui/UI_ItemIcon_101268.png",
       "id": 100100,
       "name": "黑麦",
-      "source": "野外采集\n挪德卡莱杂货店购买"
+      "source": "野外采集\n挪德卡莱杂货店购买\n至冬杂货店购买"
     },
     {
       "category": "消耗品",
@@ -10515,6 +10519,34 @@
       "source": "30级以上浪涛锚定者掉落"
     },
     {
+      "category": "角色培养素材",
+      "iconURL": "https://enka.network/ui/UI_ItemIcon_113094.png",
+      "id": 113094,
+      "name": "光溢幻象的甲胄",
+      "source": "70级以上永恒超验统辖矩阵挑战奖励\n合成台-转化页签：转化获取"
+    },
+    {
+      "category": "角色培养素材",
+      "iconURL": "https://enka.network/ui/UI_ItemIcon_113095.png",
+      "id": 113095,
+      "name": "光溢幻象的冠冕",
+      "source": "70级以上永恒超验统辖矩阵挑战奖励\n合成台-转化页签：转化获取"
+    },
+    {
+      "category": "角色培养素材",
+      "iconURL": "https://enka.network/ui/UI_ItemIcon_113096.png",
+      "id": 113096,
+      "name": "光溢幻象的根源",
+      "source": "70级以上永恒超验统辖矩阵挑战奖励\n合成台-转化页签：转化获取"
+    },
+    {
+      "category": "角色培养素材",
+      "iconURL": "https://enka.network/ui/UI_ItemIcon_113097.png",
+      "id": 113097,
+      "name": "破损的燧石",
+      "source": "30级以上嵌合海盘兽掉落"
+    },
+    {
       "category": "武器突破素材",
       "iconURL": "https://enka.network/ui/UI_ItemIcon_114001.png",
       "id": 114001,
@@ -12314,6 +12346,13 @@
       "source": "「银釭」的精炼材料。\n有着初采新茶香气的缨络，深蕴着「万象风角灵官」的灵力。轻拂秘银的剑身时，似能令其再焕锋锐。"
     },
     {
+      "category": "精炼材料",
+      "iconURL": "https://enka.network/ui/UI_ItemIcon_200130.png",
+      "id": 200130,
+      "name": "沉凝遂晶",
+      "source": "「炎烈狮牙」专用的精炼道具。\n埋藏在山岩之中的石英，质地坚硬，时常可见锋利的断口，相互敲击时焕生星火。\n最初，人们曾凭借一点星火照亮崎岖的道路、燃起淬炼宝剑的火焰，烧尽此身所负的枷锁。\n漫长的岁月里，最初燃起星火的皆已归于沉寂，而业已升起的焰火，却始终不曾断绝。"
+    },
+    {
       "category": "鱼竿",
       "iconURL": "https://enka.network/ui/UI_ItemIcon_200900.png",
       "id": 200900,
@@ -12440,23 +12479,36 @@
       "source": "具有播放音乐与制造炫丽光效功能的挪德卡莱月矩力机关球，是周游壶灵阿嘟从挪德卡莱带回的纪念品。\n注视机关球上放出的光影，脑海中似乎就有某种意象浮现而出。借由「外景之能」，方可在壶中洞天构筑奇妙的挪德卡莱景致…"
     },
     {
-      "category": "角色培养素材",
-      "iconURL": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113095.png",
-      "id": 113095,
-      "name": "光溢幻象的冠冕",
-      "source": "70级以上永恒超验统辖矩阵挑战奖励\n合成台-转化页签：转化获取"
-    },
-    {
-      "category": "角色培养素材",
-      "iconURL": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113097.png",
-      "id": 113097,
-      "name": "破损的燧石",
-      "source": "30级以上嵌合海盘兽掉落"
+      "category": "消耗品",
+      "iconURL": "https://enka.network/ui/UI_ItemIcon_222006.png",
+      "id": 222006,
+      "name": "「极映之霜牖」",
+      "source": "以臻冰精心雕琢而成、具有折射华美光线功能的至冬造物，是周游壶灵阿嘟从至冬带回的纪念品。\n注视窗面上流转的冰棱与雪花，脑海中似乎就有某种意象浮现而出。借由「外景之能」，方可在壶中洞天构筑静穆而瑰丽的至冬景致…"
     }
   ],
-  "updatedAt": "2026-12-18T18:57:31Z",
-  "version": "genshin-db-2026.12.18",
+  "updatedAt": "2026-12-20T13:23:10Z",
+  "version": "genshin-db-2026.12.20",
   "weapons": [
+    {
+      "iconURL": "https://enka.network/ui/UI_EquipIcon_Bow_Ullr.png",
+      "id": 15517,
+      "materials": [
+        "凛雪帝皇的复生",
+        "雪结片心",
+        "幻造萤屑",
+        "凛雪帝皇的庆仪",
+        "雪结镜心",
+        "幻造裂晶",
+        "凛雪帝皇的悲恤",
+        "雪结无明心",
+        "幻造晶鳞石",
+        "凛雪帝皇的辞决"
+      ],
+      "name": "银昼",
+      "rarity": 5,
+      "stat": "暴击伤害",
+      "type": "弓"
+    },
     {
       "iconURL": "https://enka.network/ui/UI_EquipIcon_Bow_Alkonost.png",
       "id": 15516,
@@ -13376,6 +13428,26 @@
       "rarity": 5,
       "stat": "暴击伤害",
       "type": "长柄武器"
+    },
+    {
+      "iconURL": "https://enka.network/ui/UI_EquipIcon_Claymore_Anchor.png",
+      "id": 12517,
+      "materials": [
+        "苍星军势的始动",
+        "沉积残片",
+        "嵌合种",
+        "苍星军势的集结",
+        "沉积结块",
+        "并生嵌合胞",
+        "苍星军势的鸣令",
+        "沉积增生物",
+        "源生嵌合体",
+        "苍星军势的征服"
+      ],
+      "name": "春潮",
+      "rarity": 5,
+      "stat": "攻击力",
+      "type": "双手剑"
     },
     {
       "iconURL": "https://enka.network/ui/UI_EquipIcon_Claymore_CrystallineSword.png",
@@ -15647,6 +15719,26 @@
       "type": "长柄武器"
     },
     {
+      "iconURL": "https://enka.network/ui/UI_EquipIcon_Claymore_NatlanEventVennessa.png",
+      "id": 12438,
+      "materials": [
+        "贡祭炽心的惶恐",
+        "雪结片心",
+        "嵌合种",
+        "贡祭炽心的踌躇",
+        "雪结镜心",
+        "并生嵌合胞",
+        "贡祭炽心的决绝",
+        "雪结无明心",
+        "源生嵌合体",
+        "贡祭炽心的荣膺"
+      ],
+      "name": "炎烈狮牙",
+      "rarity": 4,
+      "stat": "元素充能效率",
+      "type": "双手剑"
+    },
+    {
       "iconURL": "https://enka.network/ui/UI_EquipIcon_Claymore_GlintstoneClaymore.png",
       "id": 12436,
       "materials": [
@@ -17502,46 +17594,6 @@
       "rarity": 1,
       "stat": "基础攻击力",
       "type": "单手剑"
-    },
-    {
-      "iconURL": "https://enka.network/ui/UI_EquipIcon_Bow_Ullr.png",
-      "id": 15517,
-      "materials": [
-        "凛雪帝皇的复生",
-        "雪结片心",
-        "幻造萤屑",
-        "凛雪帝皇的庆仪",
-        "雪结镜心",
-        "幻造裂晶",
-        "凛雪帝皇的悲恤",
-        "雪结无明心",
-        "幻造晶鳞石",
-        "凛雪帝皇的辞决"
-      ],
-      "name": "银昼",
-      "rarity": 5,
-      "stat": "暴击伤害",
-      "type": "弓"
-    },
-    {
-      "iconURL": "https://enka.network/ui/UI_EquipIcon_Claymore_Anchor.png",
-      "id": 12517,
-      "materials": [
-        "苍星军势的始动",
-        "沉积残片",
-        "嵌合种",
-        "苍星军势的集结",
-        "沉积结块",
-        "并生嵌合胞",
-        "苍星军势的鸣令",
-        "沉积增生物",
-        "源生嵌合体",
-        "苍星军势的征服"
-      ],
-      "name": "春潮",
-      "rarity": 5,
-      "stat": "攻击力",
-      "type": "双手剑"
     }
   ]
 }

@@ -49,6 +49,100 @@
   {
     "cultivation": {
       "ascensionGemNames": [
+        "哀叙冰玉碎屑",
+        "哀叙冰玉断片",
+        "哀叙冰玉块",
+        "哀叙冰玉"
+      ],
+      "bossMaterialName": "破碎的稳定锚",
+      "commonMaterialNames": [
+        "嵌合种",
+        "并生嵌合胞",
+        "源生嵌合体"
+      ],
+      "localSpecialtyName": "妖精绿艾",
+      "talentBookNames": [
+        "「慈爱」的教导",
+        "「慈爱」的指引",
+        "「慈爱」的哲学"
+      ],
+      "weeklyBossMaterialName": "光溢幻象的冠冕"
+    },
+    "element": "冰",
+    "iconURL": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
+    "id": 10000149,
+    "materials": [
+      "哀叙冰玉碎屑",
+      "妖精绿艾",
+      "嵌合种",
+      "哀叙冰玉断片",
+      "破碎的稳定锚",
+      "并生嵌合胞",
+      "哀叙冰玉块",
+      "源生嵌合体",
+      "哀叙冰玉",
+      "「慈爱」的哲学",
+      "光溢幻象的冠冕",
+      "智识之冕",
+      "「慈爱」的教导",
+      "「慈爱」的指引"
+    ],
+    "name": "安娜丝塔夏",
+    "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Anastasya.png",
+    "rarity": 5,
+    "region": "至冬",
+    "weaponType": "弓"
+  },
+  {
+    "cultivation": {
+      "ascensionGemNames": [
+        "最胜紫晶碎屑",
+        "最胜紫晶断片",
+        "最胜紫晶块",
+        "最胜紫晶"
+      ],
+      "bossMaterialName": "破损的燧石",
+      "commonMaterialNames": [
+        "幻造萤屑",
+        "幻造裂晶",
+        "幻造晶鳞石"
+      ],
+      "localSpecialtyName": "植绒草",
+      "talentBookNames": [
+        "「荣光」的教导",
+        "「荣光」的指引",
+        "「荣光」的哲学"
+      ],
+      "weeklyBossMaterialName": "扭曲的枯枝"
+    },
+    "element": "雷",
+    "iconURL": "https://enka.network/ui/UI_AvatarIcon_Danica.png",
+    "id": 10000147,
+    "materials": [
+      "最胜紫晶碎屑",
+      "植绒草",
+      "幻造萤屑",
+      "最胜紫晶断片",
+      "破损的燧石",
+      "幻造裂晶",
+      "最胜紫晶块",
+      "幻造晶鳞石",
+      "最胜紫晶",
+      "「荣光」的哲学",
+      "扭曲的枯枝",
+      "智识之冕",
+      "「荣光」的教导",
+      "「荣光」的指引"
+    ],
+    "name": "达妮卡",
+    "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Danica.png",
+    "rarity": 5,
+    "region": "至冬",
+    "weaponType": "双手剑"
+  },
+  {
+    "cultivation": {
+      "ascensionGemNames": [
         "自在松石碎屑",
         "自在松石断片",
         "自在松石块",
@@ -163,6 +257,7 @@
       "weeklyBossMaterialName": "贤医的假面"
     },
     "element": "雷",
+    "iconURL": "https://enka.network/ui/UI_AvatarIcon_Mitya.png",
     "id": 10000136,
     "materials": [
       "最胜紫晶碎屑",
@@ -181,6 +276,7 @@
       "「慈爱」的指引"
     ],
     "name": "米提亚",
+    "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Mitya.png",
     "rarity": 5,
     "region": "至冬",
     "weaponType": "法器"
@@ -3453,6 +3549,7 @@
       "weeklyBossMaterialName": "赝作的树脂"
     },
     "element": "雷",
+    "iconURL": "https://enka.network/ui/UI_AvatarIcon_Valeriy.png",
     "id": 10000137,
     "materials": [
       "最胜紫晶碎屑",
@@ -3471,6 +3568,7 @@
       "「荣光」的指引"
     ],
     "name": "瓦列里",
+    "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Valeriy.png",
     "rarity": 4,
     "region": "至冬",
     "weaponType": "单手剑"
@@ -5824,99 +5922,5 @@
     "rarity": 4,
     "region": "蒙德",
     "weaponType": "法器"
-  },
-  {
-    "cultivation": {
-      "ascensionGemNames": [
-        "哀叙冰玉碎屑",
-        "哀叙冰玉断片",
-        "哀叙冰玉块",
-        "哀叙冰玉"
-      ],
-      "bossMaterialName": "破碎的稳定锚",
-      "commonMaterialNames": [
-        "嵌合种",
-        "并生嵌合胞",
-        "源生嵌合体"
-      ],
-      "localSpecialtyName": "妖精绿艾",
-      "talentBookNames": [
-        "「慈爱」的教导",
-        "「慈爱」的指引",
-        "「慈爱」的哲学"
-      ],
-      "weeklyBossMaterialName": "光溢幻象的冠冕"
-    },
-    "element": "冰",
-    "iconURL": "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
-    "id": 10000149,
-    "materials": [
-      "哀叙冰玉碎屑",
-      "哀叙冰玉断片",
-      "哀叙冰玉块",
-      "哀叙冰玉",
-      "破碎的稳定锚",
-      "妖精绿艾",
-      "嵌合种",
-      "并生嵌合胞",
-      "源生嵌合体",
-      "「慈爱」的教导",
-      "「慈爱」的指引",
-      "「慈爱」的哲学",
-      "光溢幻象的冠冕",
-      "智识之冕"
-    ],
-    "name": "安娜丝塔夏",
-    "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Anastasya.png",
-    "rarity": 5,
-    "region": "至冬",
-    "weaponType": "弓"
-  },
-  {
-    "cultivation": {
-      "ascensionGemNames": [
-        "最胜紫晶碎屑",
-        "最胜紫晶断片",
-        "最胜紫晶块",
-        "最胜紫晶"
-      ],
-      "bossMaterialName": "破损的燧石",
-      "commonMaterialNames": [
-        "幻造萤屑",
-        "幻造裂晶",
-        "幻造晶鳞石"
-      ],
-      "localSpecialtyName": "植绒草",
-      "talentBookNames": [
-        "「荣光」的教导",
-        "「荣光」的指引",
-        "「荣光」的哲学"
-      ],
-      "weeklyBossMaterialName": "扭曲的枯枝"
-    },
-    "element": "雷",
-    "iconURL": "https://enka.network/ui/UI_AvatarIcon_Danica.png",
-    "id": 10000147,
-    "materials": [
-      "最胜紫晶碎屑",
-      "最胜紫晶断片",
-      "最胜紫晶块",
-      "最胜紫晶",
-      "破损的燧石",
-      "植绒草",
-      "幻造萤屑",
-      "幻造裂晶",
-      "幻造晶鳞石",
-      "「荣光」的教导",
-      "「荣光」的指引",
-      "「荣光」的哲学",
-      "扭曲的枯枝",
-      "智识之冕"
-    ],
-    "name": "达妮卡",
-    "portraitURL": "https://enka.network/ui/UI_AvatarIcon_Side_Danica.png",
-    "rarity": 5,
-    "region": "至冬",
-    "weaponType": "双手剑"
   }
 ]
