@@ -111,6 +111,16 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/10/23/d030bb81196ef3fff410d9f9c4d6120d_5245917935282258365_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-26 03:59:59",
+      "id": "21168",
+      "startTime": "2026-12-21 12:00:00",
+      "subtitle": "「幽境危战」",
+      "title": "「幽境危战」活动：紊乱地脉挑战",
+      "type": "活动公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/ace35f3322fde393e9d2ea23450e8336_8895065986918612189_transformed.jpg",
       "contentURL": null,
       "endTime": "2026-12-28 03:59:59",
@@ -302,5 +312,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:23:10Z"
+  "updatedAt": "2026-12-21T08:58:53Z"
 }
