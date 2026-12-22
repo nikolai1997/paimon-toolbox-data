@@ -271,16 +271,6 @@
       "type": "千星奇域"
     },
     {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/02/baaf77b41d4724daba9d30eb473b0cc5_1518532356314843502_transformed.jpg",
-      "contentURL": null,
-      "endTime": "2027-01-25 03:59:59",
-      "id": "22051",
-      "startTime": "2026-12-14 12:00:00",
-      "subtitle": "「奇域秘藏·云光流岚」",
-      "title": "「奇域秘藏·云光流岚」奇偶装扮上架",
-      "type": "千星奇域"
-    },
-    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/04/ed3142759174f4dee3aec6207c862646_4064646110279401346_transformed.jpg",
       "contentURL": null,
       "endTime": "2027-01-25 03:59:59",
@@ -288,6 +278,16 @@
       "startTime": "2026-12-14 12:00:00",
       "subtitle": "「奇域秘藏·巧阵角弈」",
       "title": "「奇域秘藏·巧阵角弈」奇偶装扮上新",
+      "type": "千星奇域"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/02/baaf77b41d4724daba9d30eb473b0cc5_1518532356314843502_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-25 03:59:59",
+      "id": "22051",
+      "startTime": "2026-12-14 12:00:00",
+      "subtitle": "「奇域秘藏·云光流岚」",
+      "title": "「奇域秘藏·云光流岚」奇偶装扮上架",
       "type": "千星奇域"
     },
     {
@@ -312,5 +312,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:58:53Z"
+  "updatedAt": "2026-12-22T16:50:53Z"
 }
