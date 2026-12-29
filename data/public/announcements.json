@@ -111,6 +111,16 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/3301e85b7fca64bc25921804f590e289_5482544701981078804_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-18 03:59:59",
+      "id": "22045",
+      "startTime": "2026-12-29 12:00:00",
+      "subtitle": "「风之歌与花之名」",
+      "title": "「风之歌与花之名」活动：参与获取活动专属武器「双手剑·炎烈狮牙」",
+      "type": "活动公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/10/23/d030bb81196ef3fff410d9f9c4d6120d_5245917935282258365_transformed.jpg",
       "contentURL": null,
       "endTime": "2027-01-26 03:59:59",
@@ -312,5 +322,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:12:02Z"
+  "updatedAt": "2026-12-29T11:04:13Z"
 }
