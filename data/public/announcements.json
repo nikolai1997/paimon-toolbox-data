@@ -21,6 +21,26 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/28/116fb977f98c8c8df1c97df328510626_1023441562576150312_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-06 23:59:59",
+      "id": "22132",
+      "startTime": "2026-12-30 13:00:00",
+      "subtitle": "游戏原声EP专辑《雪落》正式上线",
+      "title": "《原神》游戏原声EP专辑《雪落 And the Snow Falls》正式上线",
+      "type": "游戏公告"
+    },
+    {
+      "banner": null,
+      "contentURL": null,
+      "endTime": "2027-01-07 23:59:59",
+      "id": "22133",
+      "startTime": "2026-12-30 12:00:00",
+      "subtitle": "原神护手霜及沐浴露开售 多款周边礼盒登场",
+      "title": "原神护手霜及沐浴露开售 多款周边礼盒登场",
+      "type": "游戏公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/10/a3be54fd099f26b56fc96c7ebc688ee9_105623349231314457_transformed.png",
       "contentURL": null,
       "endTime": "2027-01-25 23:59:59",
@@ -322,5 +342,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T11:04:13Z"
+  "updatedAt": "2026-12-30T07:56:49Z"
 }
