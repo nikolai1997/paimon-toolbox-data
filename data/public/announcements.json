@@ -131,6 +131,46 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/22/eedd0579fd047d0a92d0d640a8e4e9c6_9173856034662379511_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-26 14:59:59",
+      "id": "22047",
+      "startTime": "2026-12-31 16:00:00",
+      "subtitle": "「炽天的默想曲」祈愿",
+      "title": "「炽天的默想曲」祈愿：「喧寂于心·尼可(火)」概率UP！",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/22/9686c9316107cb64389c8798596ea373_954192653695334214_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-26 14:59:59",
+      "id": "22046",
+      "startTime": "2026-12-31 16:00:00",
+      "subtitle": "「北风的凯旋歌」祈愿",
+      "title": "「北风的凯旋歌」祈愿：「北风骑士·法尔伽(风)」概率UP！",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/22/52d18ff09b56f33a20dbe81ba51810c7_2468699153192244486_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-26 14:59:59",
+      "id": "22048",
+      "startTime": "2026-12-31 16:00:00",
+      "subtitle": "「神铸赋形」祈愿",
+      "title": "「神铸赋形」祈愿：「法器·尘光七谕」「双手剑·狼的武功歌」概率UP！",
+      "type": "活动公告"
+    },
+    {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/10/10/7bad7669e665163f74fc9f99c638b116_8030821634329851065_transformed.jpg",
+      "contentURL": null,
+      "endTime": "2027-01-18 03:59:59",
+      "id": "21368",
+      "startTime": "2026-12-31 12:00:00",
+      "subtitle": "「七圣召唤」热斗模式",
+      "title": "「七圣召唤」热斗模式：自行巧局",
+      "type": "活动公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/3301e85b7fca64bc25921804f590e289_5482544701981078804_transformed.jpg",
       "contentURL": null,
       "endTime": "2027-01-18 03:59:59",
@@ -198,16 +238,6 @@
       "startTime": "2026-12-14 12:00:00",
       "subtitle": "「宫廷女仆的自我修养」",
       "title": "「宫廷女仆的自我修养」世界任务说明",
-      "type": "活动公告"
-    },
-    {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/03/2fd2ab5ed5fae2a8e9a2f586f2cecec3_1211737576480304466_transformed.jpg",
-      "contentURL": null,
-      "endTime": "2026-12-30 23:59:59",
-      "id": "22041",
-      "startTime": "2026-12-14 12:00:00",
-      "subtitle": "「冒险助力礼包」",
-      "title": "「冒险助力礼包」第54期限时上架",
       "type": "活动公告"
     },
     {
@@ -342,5 +372,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:56:49Z"
+  "updatedAt": "2026-12-31T11:01:22Z"
 }
