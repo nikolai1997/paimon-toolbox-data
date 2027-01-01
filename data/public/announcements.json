@@ -21,6 +21,16 @@
       "type": "游戏公告"
     },
     {
+      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2023/01/31/ab26bd549f42e9994d6946ae0f286b2e_6457522219866312059.jpg",
+      "contentURL": null,
+      "endTime": "2027-02-01 12:00:00",
+      "id": "22069",
+      "startTime": "2027-01-01 12:00:01",
+      "subtitle": "「每日签到」有奖活动",
+      "title": "米游社原神区「每日签到」有奖活动开启 ",
+      "type": "游戏公告"
+    },
+    {
       "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/28/116fb977f98c8c8df1c97df328510626_1023441562576150312_transformed.jpg",
       "contentURL": null,
       "endTime": "2027-01-06 23:59:59",
@@ -58,16 +68,6 @@
       "startTime": "2026-12-04 20:30:00",
       "subtitle": "原神·提瓦特纪念站上线！",
       "title": "原神·提瓦特纪念站开启，一起阅览「提瓦特」的点滴切片。",
-      "type": "游戏公告"
-    },
-    {
-      "banner": "https://sdk-webstatic.mihoyo.com/upload/ann/2023/01/31/ab26bd549f42e9994d6946ae0f286b2e_6457522219866312059.jpg",
-      "contentURL": null,
-      "endTime": "2027-01-01 12:00:00",
-      "id": "22068",
-      "startTime": "2026-12-01 12:00:01",
-      "subtitle": "「每日签到」有奖活动",
-      "title": "米游社原神区「每日签到」有奖活动开启 ",
       "type": "游戏公告"
     },
     {
@@ -372,5 +372,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:01:22Z"
+  "updatedAt": "2027-01-01T08:25:25Z"
 }
