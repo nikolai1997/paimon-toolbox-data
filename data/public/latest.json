@@ -1,7 +1,7 @@
 {
-  "dataVersion": "genshin-db-2027.01.01",
+  "dataVersion": "genshin-db-2027.01.02",
   "notes": "资料库数据更新",
   "required": false,
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:25:25Z"
+  "updatedAt": "2027-01-02T06:27:03Z"
 }
